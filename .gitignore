@@ -92,3 +92,8 @@ logs
 
 # Database
 *.sqlite3
+
+# Local MT5/Wine runtime
+config/
+*.exe
+wget-log*
